@@ -1,0 +1,7 @@
+# How to Log in to AcmeCorp
+Summary: Instructions for logging in securely.
+
+1. Go to https://www.acmecorp.com/login
+2. Enter your registered email and password.
+3. Click Log In.
+4. If you’ve enabled two-factor authentication (2FA), enter your verification code.

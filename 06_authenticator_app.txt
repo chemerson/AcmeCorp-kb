@@ -1,0 +1,8 @@
+# Using an Authenticator App with AcmeCorp
+Summary: How to set up 2FA with an authenticator app like Google Authenticator.
+
+1. Open your authenticator app.
+2. In AcmeCorp Settings → Security, select Authenticator App.
+3. Scan the QR code displayed.
+4. Enter the 6-digit code from your app to verify.
+5. Next time you log in, use the app to generate your code.

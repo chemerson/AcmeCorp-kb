@@ -1,0 +1,7 @@
+# Troubleshooting Login Issues
+Summary: Common login problems and how to fix them.
+
+- Forgot password? → Use the reset option.
+- 2FA not working? → Check device time sync and network.
+- Account locked? → Wait 15 minutes and try again, or contact support.
+- Still can’t log in? → Reach out at support@acmecorp.com.

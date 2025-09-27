@@ -1,0 +1,7 @@
+# Enabling Two-Factor Authentication (2FA)
+Summary: Add an extra layer of security to your account.
+
+1. Log in and go to Settings → Security.
+2. Under Two-Factor Authentication, click Enable.
+3. Choose Authenticator App or SMS Code.
+4. Follow the prompts to complete setup.

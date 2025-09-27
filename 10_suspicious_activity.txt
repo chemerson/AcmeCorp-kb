@@ -1,0 +1,7 @@
+# Recognizing Suspicious Login Activity
+Summary: How AcmeCorp protects your account from unauthorized access.
+
+- AcmeCorp monitors for unusual login attempts.
+- You’ll receive an email notification for logins from new devices or locations.
+- If it wasn’t you, immediately reset your password and enable 2FA.
+- Report suspicious activity to security@acmecorp.com.

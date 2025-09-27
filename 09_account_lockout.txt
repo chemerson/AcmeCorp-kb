@@ -1,0 +1,7 @@
+# Account Lockout and Recovery
+Summary: What happens if your account is temporarily locked.
+
+1. After 5 failed login attempts, AcmeCorp locks your account for security.
+2. You’ll see a message saying Account Locked.
+3. Wait 15 minutes before retrying.
+4. If you can’t regain access, use Forgot Password or contact support.

@@ -1,0 +1,6 @@
+# Managing Trusted Devices
+Summary: Remembering devices you frequently log in from.
+
+1. When logging in with 2FA, select Trust this device.
+2. Trusted devices won’t ask for 2FA for 30 days.
+3. To remove trusted devices, go to Settings → Security → Trusted Devices and click Remove.

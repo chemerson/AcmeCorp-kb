@@ -1,0 +1,7 @@
+# How to Create an AcmeCorp Account
+Summary: Step-by-step guide to signing up for a new AcmeCorp account.
+
+1. Visit https://www.acmecorp.com/signup
+2. Enter your name, email, and a secure password.
+3. Verify your email by clicking the confirmation link.
+4. Once verified, you can log in with your credentials.
